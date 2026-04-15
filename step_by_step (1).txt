@@ -1,0 +1,11 @@
+
+
+1.Start
+2.Set a loop that runs from 1 to 10
+3.Start a loop that runs from 1 to 10
+4.Get a number from the user
+5.If the entered number is even (divisible by 2 with no remainder)
+6.Add the number to sum
+7.Repeat steps 4-6 until the loop ends
+8.Display the value of sum on the screen 
+9.End
